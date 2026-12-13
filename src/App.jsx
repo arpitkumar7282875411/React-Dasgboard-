@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import {Home} from './pages/Home'
 import {Login} from './pages/Login'
 import {Dashboard} from './pages/Dashboard'
-import ProtectedRoute from "./ProtectedRoute";
+import ProtectedRoute from "./protectedRoute";
 import { useUserData } from './context/UserContext'
 const App = () => {
   const {logoutUser,username}=useUserData()
